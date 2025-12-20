@@ -14,7 +14,7 @@
 ![License](https://img.shields.io/badge/License-Academic-lightgrey)
 
 <!-- ================================================== -->
-# 🎉 TuniVibe — Plateforme NoSQL de Gestion et Réservation d’Événements
+# TuniVibe — Plateforme NoSQL de Gestion et Réservation d’Événements
 
 ## 📖 Description du projet
 
