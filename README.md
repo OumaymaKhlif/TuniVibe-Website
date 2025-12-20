@@ -54,7 +54,7 @@ TuniVibe suit une **architecture client–serveur basée sur des API REST** :
 L’architecture de **TuniVibe** repose sur une séparation claire entre le frontend, le backend et la base de données,
 afin d’assurer la scalabilité, la maintenabilité et la performance du système.
 
-![Architecture TuniVibe](TuniVibe_Architecture.jpg)
+![Architecture TuniVibe](Architecture.jpg)
 
 ---
 
