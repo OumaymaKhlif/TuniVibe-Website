@@ -247,8 +247,11 @@ npm run dev
 ## 👩‍💻 Réalisé par
 
 **Oumayma Khlif**
+
 **Yessine Abdelmaksoud**
+
 Projet académique — Spring Boot & MongoDB
+
 Année universitaire 2024–2025
 
 ---
